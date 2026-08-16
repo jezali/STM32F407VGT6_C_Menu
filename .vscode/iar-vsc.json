@@ -1,0 +1,18 @@
+{
+  "workspace": {
+    "path": "${workspaceFolder}\\EWARM\\Project.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\EWARM\\Project.eww": {
+      "configs": {
+        "${workspaceFolder}\\EWARM\\pwm1.ewp": "pwm1"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\EWARM\\pwm1.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "c:\\ST\\iar\\ewarm-9.70.2"
+  }
+}
