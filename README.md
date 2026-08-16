@@ -226,15 +226,15 @@ The application follows a simple state-based menu architecture.
                     |   Main Menu    |
                     +-------+--------+
                             |
-          +-----------------+------------------+
-          |                 |                  |
-          v                 v                  v
-     Terminal            Melody            Joystick
-          |                 |                  |
-          +-----------------+------------------+
-                            |
-                            v
-                          Dimmer
+          +-----------------+---------------------------------+
+          |                 |              |                  |
+          v                 v              v                  v
+      Terminal            Melody         Dimmer           Joystick
+          |                 |              |                  |
+          +-----------------+---------------------------------+
+                            
+                            
+                          
 ```
 
 The selected menu item is stored in `MenuIndex`, while `InMenu` determines whether the application is currently displaying the menu or running one of the applications.
