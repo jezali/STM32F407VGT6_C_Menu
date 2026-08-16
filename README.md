@@ -217,23 +217,23 @@ This provides a visual indication that the main firmware is running normally.
 The application follows a simple state-based menu architecture.
 
 ```text
-                  +----------------+
-                  |   Main Loop    |
-                  +-------+--------+
-                          |
-                          v
-                  +----------------+
-                  |   Main Menu    |
-                  +-------+--------+
-                          |
-          +----------------+--------------+----------------+
-          |                |              |                |
-          v                v              v                v
-      Terminal           Melody         Dimmer         Joystick
-          |                |              |                |
-          +----------------+--------------+----------------+
-                            
-                            
+                          +----------------+
+                          |   Main Loop    |
+                          +-------+--------+
+                                  |
+                                  v
+                          +----------------+
+                          |   Main Menu    | < ----------------------
+                          +-------+--------+                        |
+                                  |                                 |
+          +----------------+--------------+----------------+        |
+          |                |              |                |        |
+          v                v              v                v        |
+      Terminal           Melody         Dimmer         Joystick     |
+          |                |              |                |        |
+          +----------------+--------------+----------------+        |
+                                  |                                 |
+                                  > ---------------------------------
                           
 ```
 
