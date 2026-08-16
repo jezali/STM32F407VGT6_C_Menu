@@ -401,4 +401,6 @@ TIM10 → Buzzer tone generation
 
 This demonstrates how timer peripherals can be reused for different real-time output functions.
 
+---
+
 by jezali
